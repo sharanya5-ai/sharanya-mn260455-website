@@ -1,34 +1,101 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>My Page</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharanya M N - Personal Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #222;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 6px 0;
+    }
+    header p {
+      margin: 0;
+      font-size: 16px;
+    }
+    section {
+      margin-top: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    section:last-child {
+      border-bottom: none;
+    }
+    h2 {
+      color: #1e3a8a;
+      margin-bottom: 8px;
+    }
+    img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 2px solid #1e3a8a;
+    }
+  </style>
 </head>
-
 <body>
+  <div class="container">
+    <header>
+      <h1>Welcome to My Personal Website</h1>
+      <p>Sharanya M N</p>
+    </header>
 
-<h1>Welcome</h1>
+    <section>
+      <h2>About Me</h2>
+      <p>Hello! I am Sharanya M N, a 1st-year Bachelor of Engineering (B.E.) student. I enjoy learning programming, web development, and building creative tech projects.</p>
+    </section>
 
- <img src="photo.jpg" style="width:100px !important; height:100px !important; object-fit:contain;">
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>B.E. (1st Year)</strong> – Visvesvaraya Technological University (VTU)</li>
+        <li><strong>Pre-University (PUC)</strong> – Science Stream</li>
+      </ul>
+    </section>
 
-<ul>
-    <li>Reading</li>
-    <li>Travel</li>
-</ul>
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>C Programming</li>
+        <li>HTML &amp; CSS</li>
+        <li>Problem Solving &amp; Mathematics</li>
+      </ul>
+    </section>
 
-<select>
-    <option>India</option>
-    <option>India</option>
-</select>
+    <section>
+      <h2>Hobbies &amp; Interests</h2>
+      <ul>
+        <li>Reading</li>
+        <li>Traveling</li>
+      </ul>
+    </section>
 
-<table border="1">
-    <tr>
-        <td>Name</td>
-        <td>Age</td>
-    </tr>
-    <tr>
-        <td>sharanya m n</td>
-        <td>18</td>
-    </tr>
-</table>
-
+    <section>
+      <h2>My Photo</h2>
+      <img src="photo.jpg" alt="Sharanya M N">
+    </section>
+  </div>
 </body>
 </html>
